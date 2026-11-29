@@ -14,10 +14,24 @@ export default function Appetizer() {
     alt='Akara' 
     className='w-full md:w-1/2 h-55 object-cover rounded-xl '
     />
-    
   </div>
-  <div className="basis-64">02</div>
-  <div className="basis-64">03</div>
+
+
+  <div className="basis-64">
+    <img
+    src="/assets/domoro.imgs/Nem_rolls.jpg"
+    alt='Nem(Spring Rolls)' 
+    className='w-full md:w-1/2 h-55 object-cover rounded-xl '
+    />
+  </div>
+
+  <div className="basis-64">
+    <img
+    src="/assets/domoro.imgs/meat_pie.jpg"
+    alt='Fish Pie' 
+    className='w-full md:w-1/2 h-55 object-cover rounded-xl '
+    />
+  </div>
 </div>
 
    </div>
