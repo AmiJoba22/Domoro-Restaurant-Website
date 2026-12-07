@@ -17,12 +17,17 @@ export default function Appetizer() {
   </div>
 
 
-  <div className="basis-64">
-    <img
+  <div className="basis-64 flex justify-center items-center flex-nowrap">
+    <img 
     src="/assets/domoro.imgs/Nem_rolls.jpg"
     alt='Nem(Spring Rolls)' 
     className='w-full md:w-1/2 h-55 object-cover rounded-xl '
     />
+    <div className="itm-info bg-[#842b2b] rounded-xl">
+      <p> Nem (Spring Rolls)</p>
+      <p>Price: $5.50 </p>
+      <button> Learn More </button>
+    </div>
   </div>
 
   <div className="basis-64">
